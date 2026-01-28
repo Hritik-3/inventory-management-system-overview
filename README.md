@@ -1,21 +1,66 @@
-# Inventory Management System – Full Stack Project
+# 🏢 Inventory Management System – Full Stack Enterprise Application
 
-Enterprise-grade role-based Inventory Management System with end-to-end workflow from procurement to production.
+A role-based enterprise system that manages **Procurement, Inventory, Production, and Supplier workflows** with secure authentication and real-time operational tracking.
+
+This project demonstrates a complete **full-stack architecture** using Angular frontend and Spring Boot backend.
+
+---
 
 ## 🔗 Project Repositories
 
-### 🖥 Frontend (Angular)
-https://github.com/Hritik-3/inventory-management-frontend
+### 🖥 Frontend (Angular Application)
+Handles dashboards, forms, role-based views, and user interaction.
 
-### ⚙️ Backend (Spring Boot)
-https://github.com/Hritik-3/inventory-management-system
+👉 https://github.com/Hritik-3/inventory-management-frontend
 
-## 🧩 Features
+---
+
+### ⚙️ Backend (Spring Boot REST APIs)
+Handles authentication, business logic, database operations, and system security.
+
+👉 https://github.com/Hritik-3/inventory-management-system
+
+---
+
+## 🧩 Key Features
+
 - Role-Based Access Control (RBAC)
-- JWT Authentication
-- Procurement → Inventory → Production workflow
-- Supplier & Order Management
-- Reports and Dashboards
+- Secure JWT Authentication
+- End-to-end Procurement → Inventory → Production workflow
+- Supplier Order & Return Management
+- Inventory Monitoring & Alerts
+- Production Scheduling & Tracking
+- Reports & Dashboard Analytics
+
+---
+
+## 👥 User Roles
+
+- Admin  
+- Procurement Officer  
+- Inventory Manager  
+- Production Manager  
+- Supplier  
+
+Each role has controlled access using **Spring Security + JWT authorization**.
+
+---
 
 ## 🛠 Tech Stack
-Java, Spring Boot, Spring Security, JWT, Angular, Oracle DB
+
+**Frontend:** Angular, TypeScript, HTML, CSS  
+**Backend:** Java, Spring Boot, Spring Security, JWT  
+**Database:** Oracle SQL  
+**Architecture:** REST APIs, Layered Architecture
+
+---
+
+## 🎯 Project Purpose
+
+This system simulates a real-world enterprise environment where multiple departments interact through a secure and centralized platform.
+
+It demonstrates:
+- Full-stack development
+- Secure authentication & authorization
+- Role-based system design
+- Real-time workflow coordination
